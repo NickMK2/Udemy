@@ -1,0 +1,4 @@
+=== CÁLCULO ESTABILIZADO ===
+Términos totales calculados: 11707777931
+Valor de Pi aproximado:      3.141592653675206542839744
+Valor de Pi real Java:       3.141592653589793
