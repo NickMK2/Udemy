@@ -27,7 +27,7 @@ public class ManejoSubcadenas {
         System.out.println("indice3 = " + indice3);
         var indiceNull = cadena1.indexOf("java");
         System.out.println("indiceNull = " + indiceNull);
-        
+
         //Reemplazar subcadenas
         var cadena = "Hola Mundo";
         System.out.println("cadena = " + cadena);
@@ -35,5 +35,9 @@ public class ManejoSubcadenas {
         System.out.println("nuevaCadena = " + nuevaCadena);
         var nuevaCadenaAdios = cadena1.replace("Hola", "Adios");
         System.out.println("nuevaCadenaAdios = " + nuevaCadenaAdios);
+        
+        System.out.println(cadena1.replace("Mundo", "Gente"));
+        var nuevaCadena2 = cadena1.replace("Mundo", "Papito");
+        System.out.println("nuevaCadena2 = " + nuevaCadena2);
     }
 }

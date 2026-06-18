@@ -22,12 +22,23 @@ public class MasConcatenacionCadenas {
 
         //Metodo StringBuilder
         var constructorCadenas = new StringBuilder();
-        constructorCadenas.append(cadena1);
-        constructorCadenas.append("😂");
-        constructorCadenas.append(cadena2);
+        //constructorCadenas.append(cadena1);
+        //constructorCadenas.append("😂");
+        //constructorCadenas.append(cadena2);
+        constructorCadenas.append("Hola").append(" ").append("Mundo");
         System.out.println("constructorCadenas = " + constructorCadenas);
-        var resultado = constructorCadenas.toString();
-        System.out.println("resultado = " + resultado);
+        var resultadoStringBuilder = constructorCadenas.toString();
+        System.out.println("resultadoStringBuilder = " + resultadoStringBuilder);
+
+        //Metodo String Buffer
+        var stringBuffer = new StringBuffer();
+        stringBuffer.append("Hola").append(" ").append("Mundo");
+        var resultadoStringBuffer = stringBuffer.toString();
+        System.out.println("resultadoStringBuffer = " + resultadoStringBuffer);
+
+        //Metodo Join
+        var resultadoJoin = String.join(" ", cadena1, cadena2, "Esta es otra cadena", "Otraaaa");
+        System.out.println("resultadoJoin = " + resultadoJoin);
     }
 
 }
